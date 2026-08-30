@@ -40,7 +40,7 @@ def main():
 
     voting_controller.voteRank(voterId=1, rank1="C01", rank2="C02", rank3="C03")
     voting_controller.voteRank(voterId=2, rank1="C01", rank2="C02", rank3="C03")
-    voting_controller.voteRank(voterId=3, rank1="C01", rank2="C02", rank3="C03")
+    voting_controller.voteRank(voterId=3, rank1="C02", rank2="C03", rank3="C04")  
 
     print("=== เริ่มการทดสอบโปรแกรมตามกรณี T1-T6 ===")
 
