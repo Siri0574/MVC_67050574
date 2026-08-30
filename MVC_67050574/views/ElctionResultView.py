@@ -1,6 +1,6 @@
 class ElectionResultView:
     def displayAuditDashboard(self, manager, groups):
-        print("\n=================== AUDIT DASHBOARD ===================")
+        print("\n=================== DASHBOARD ===================")
         print("สถานะการเลือกตั้ง: CLOSED")
         print(f"จำนวนบัตรทั้งหมด: {len(manager.ballots)} ใบ")
         print("\n--- กลุ่มบัตรที่รอตรวจสอบ (PENDING) ---")
@@ -17,11 +17,11 @@ class ElectionResultView:
 
     def displayFinalResult(self, manager):
         print("\n=================== สรุปผลการเลือกตั้ง ===================")
-        print("สถานะการเลือกตั้ง: SUMMARIZED")
+        print("สถานะการเลือกตั้ง")
         accepted_count = sum(1 for b in manager.ballots if b.status == "VALID")
         rejected_count = sum(1 for b in manager.ballots if b.status == "INVALID")
-        print(f"จำนวนบัตรที่รับรองแล้ว (ACCEPTED): {accepted_count} ใบ")
-        print(f"จำนวนบัตรที่ไม่นับ (REJECTED): {rejected_count} ใบ")
+        print(f"จำนวนบัตรที่รับรองแล้ว : {accepted_count} ใบ")
+        print(f"จำนวนบัตรที่ไม่นับ : {rejected_count} ใบ")
         
         scores = manager.calculate_scores()
         print("\n--- คะแนนรวมขั้นสุดท้าย ---")
